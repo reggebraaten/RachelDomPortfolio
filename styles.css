@@ -47,7 +47,7 @@ h2 {
 
 /* Main Navigation Links */
 .navbar a,
-.dropbtn {
+.dropdown-button {
     color: white;
     font-family: "Trebuchet MS", sans-serif;
     font-size: 18px;
@@ -63,12 +63,12 @@ h2 {
 }
 
 /* Dropdown Button */
-.dropbtn {
+.dropdown-button {
     cursor: pointer;
     list-style: none;
 }
 
-.dropbtn::-webkit-details-marker {
+.dropdown-button::-webkit-details-marker {
     display: none;
 }
 
@@ -99,7 +99,7 @@ h2 {
 
 /* Navigation Hover Effects */
 .navbar > a:hover,
-.dropbtn:hover {
+.dropdown-button:hover {
     background-color: #2FB4C3;
 }
 
