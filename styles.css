@@ -6,7 +6,7 @@ body {
     color: #173F5F;
     text-align: center;
 }
-A
+
 /* Header Styling */
 header {
     background: linear-gradient(135deg,
@@ -63,9 +63,15 @@ h2 {
 }
 
 /* Dropdown Button */
-.dropdown-button {
+.navbar .dropdown-button {
+	color: #FFFFFF;
+	font-family: "Trebuchet MS", sans-serif;
+	font-size: 18px;
+	font-weight: bold;
+	padding: 12px 20px;
     cursor: pointer;
     list-style: none;
+	display: block;
 }
 
 .dropdown-button::-webkit-details-marker {
@@ -107,6 +113,7 @@ h2 {
 .dropdown-content a:hover {
     background-color: #74D5CF;
     color: #173F5F;
+}
 	
 	
 /* About Me Page */
