@@ -1,1 +1,76 @@
 
+/* Navigation Bar */
+.navbar {
+    background-color: #173F5F;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 15px 20px;
+}
+
+/* Main Navigation Links */
+.navbar a,
+.dropbtn {
+    color: white;
+    font-family: "Trebuchet MS", sans-serif;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 10px;
+}
+
+/* Dropdown Menu */
+.dropdown {
+    position: relative;
+}
+
+/* Dropdown Button */
+.dropbtn {
+    cursor: pointer;
+    list-style: none;
+}
+
+.dropbtn::-webkit-details-marker {
+    display: none;
+}
+
+/* Dropdown Content */
+.dropdown-content {
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #FFF3DF;
+    min-width: 280px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+    z-index: 1000;
+    overflow: hidden;
+}
+
+/* Individual Dropdown Links */
+.dropdown-content a {
+    display: block;
+    color: #173F5F;
+    text-align: left;
+    font-size: 16px;
+    padding: 15px 20px;
+    border-bottom: 1px solid #E5D8C5;
+    border-radius: 0;
+}
+
+/* Navigation Hover Effects */
+.navbar > a:hover,
+.dropbtn:hover {
+    background-color: #2FB4C3;
+}
+
+/* Dropdown Hover Effects */
+.dropdown-content a:hover {
+    background-color: #74D5CF;
+    color: #173F5F;
+}
+
