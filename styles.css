@@ -12,7 +12,7 @@
 
 /* Main Navigation Links */
 .navbar a,
-.dropdown-button {
+.dropbtn {
     color: white;
     font-family: "Trebuchet MS", sans-serif;
     font-size: 18px;
@@ -28,12 +28,12 @@
 }
 
 /* Dropdown Button */
-.dropdown-button {
+.dropbtn {
     cursor: pointer;
     list-style: none;
 }
 
-.dropdown-button::-webkit-details-marker {
+.dropbtn::-webkit-details-marker {
     display: none;
 }
 
@@ -64,7 +64,7 @@
 
 /* Navigation Hover Effects */
 .navbar > a:hover,
-.dropdown-button:hover {
+.dropbtn:hover {
     background-color: #2FB4C3;
 }
 
@@ -72,5 +72,83 @@
 .dropdown-content a:hover {
     background-color: #74D5CF;
     color: #173F5F;
+	
+	
+/* About Me Page */
+.about-page {
+    max-width: 1100px;
+    margin: auto;
+    padding: 30px 20px;
 }
+
+/* About Me Sections */
+.about-section {
+    background-color: #FFFFFF;
+    padding: 35px;
+    margin: 30px auto;
+    border-radius: 25px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.10);
+}
+
+.about-section h2 {
+    color: #D96C55;
+    font-family: Georgia, serif;
+    font-size: 30px;
+}
+
+.about-section p {
+    color: #173F5F;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* About Me Cards */
+.about-cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin: 40px 0;
+}
+
+.about-card {
+    background-color: #BDEDEB;
+    padding: 25px;
+    border-radius: 20px;
+    flex: 1 1 220px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.10);
+}
+
+.about-card:nth-child(2) {
+    background-color: #FFD3D9;
+}
+
+.about-card:nth-child(3) {
+    background-color: #FFE2A0;
+}
+
+.about-card h3 {
+    color: #173F5F;
+    font-size: 24px;
+}
+
+.about-card p {
+    color: #173F5F;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+/* Inspirational Quote */
+.about-quote {
+    color: #D96C55;
+    font-family: Georgia, serif;
+    font-size: 22px;
+    font-style: italic;
+    padding: 25px;
+}
+
+
+
+
+
 
