@@ -28,9 +28,15 @@
 }
 
 /* Dropdown Button */
-.dropdown-button {
+.navbar	.dropdown-button {
+	color: white;
+	font-family: "Trebuchet MS", sans-serif;
+	font-size: 18px;
+	font-weight: bold;
+	padding: 12px 20px;
     cursor: pointer;
     list-style: none;
+	display: block;
 }
 
 .dropdown-button::-webkit-details-marker {
