@@ -55,6 +55,13 @@ h4 {
     line-height: 1.7;
 }
 
+/* Request a Quote Banner */
+.jumbotron.quote-banner {
+    background-color: #343A40;
+    background-image: none;
+    color: #FFFFFF;
+}
+
 /* Welcome Banner Button */
 .jumbotron .btn {
     background-color: #46594B;
