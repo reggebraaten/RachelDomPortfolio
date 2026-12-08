@@ -8,7 +8,7 @@ body {
 h1 {
 	font-family: Georgia, serif;
 	font-size:  40px;
-	color: 3B3028;
+	color: #3B3028;
 	text-align: center;
 	border:  3px solid #3B3028;
 	background-color: #C78F82;
@@ -52,12 +52,13 @@ img {
 	background-color: #737B4C;
 }
 
-/* Remove bullets and position links */
+/* Remove bullets and and center nav links */
 .navbar ul {
 	list-style-type: none;
 	margin: 0;
 	padding: 0;
 	display: flex;
+	justify-content: center;
 	flex-wrap: wrap;
 }
 
@@ -74,7 +75,8 @@ img {
 
 /* Navigation hover effect */
 .navbar li a:hover {
-	background color: #3B3028;
+	background-color: #3B3028;
 }
+
 
 
