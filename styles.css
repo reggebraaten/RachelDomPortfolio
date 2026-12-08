@@ -196,7 +196,7 @@ h2 {
 .gallery img {
     width: 100%;
 	max-width: 300px;
-    height: auto;
+    height: 500px;
     border-radius: 15px;
 }
 
