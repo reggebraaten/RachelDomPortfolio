@@ -205,13 +205,7 @@ h2 {
     font-size: 16px;
 }
 
-/* Paragraph Alignment */
-.card p,
-.project-card p,
-.about-section p,
-.about-card p {
-    text-align: left;
-}
+
 
 
 
