@@ -286,7 +286,7 @@ main {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    align-items: flex-start;
+    align-items: center;
     gap: 25px;
     padding: 30px 20px;
 }
