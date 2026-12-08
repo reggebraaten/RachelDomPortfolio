@@ -62,6 +62,12 @@ h4 {
     color: #FFFFFF;
 }
 
+/* Request Page Background*/
+body.request-page {
+    background-color: #EDE6D9;
+    background-image: none;
+}
+
 /* Welcome Banner Button */
 .jumbotron .btn {
     background-color: #46594B;
